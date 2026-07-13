@@ -1,0 +1,41 @@
+timestamp,source_ip,destination_ip,source_port,destination_port,protocol,event_category,severity,username,message
+2025-06-17 08:15:23,10.0.0.45,192.168.1.100,54321,22,SSH,Authentication Failure,8,jdoe,Failed SSH login attempt - invalid password
+2025-06-17 08:15:25,10.0.0.45,192.168.1.100,54322,22,SSH,Authentication Failure,8,jdoe,Failed SSH login attempt - invalid password
+2025-06-17 08:15:28,10.0.0.45,192.168.1.100,54323,22,SSH,Authentication Failure,8,jdoe,Failed SSH login attempt - invalid password
+2025-06-17 08:15:30,10.0.0.45,192.168.1.100,54324,22,SSH,Authentication Failure,8,jdoe,Failed SSH login attempt - invalid password
+2025-06-17 08:15:33,10.0.0.45,192.168.1.100,54325,22,SSH,Authentication Failure,8,jdoe,Failed SSH login attempt - invalid password
+2025-06-17 08:16:01,10.0.0.45,192.168.1.100,54326,22,SSH,Authentication Success,3,jdoe,Successful SSH login after multiple failures
+2025-06-17 08:20:12,10.0.0.45,192.168.1.100,54327,443,TCP,Web Traffic,2,,HTTPS connection to internal web server
+2025-06-17 08:25:45,10.0.0.45,10.0.0.88,54328,445,SMB,File Access,6,,SMB share access to \\fileserver\share
+2025-06-17 08:30:00,192.168.1.200,10.0.0.88,80,3306,MYSQL,Database Query,4,app_user,SELECT * FROM users WHERE email='test@example.com'
+2025-06-17 08:35:22,10.0.0.45,10.0.0.88,54329,3389,RDP,Authentication Success,3,admin,RDP login to workstation
+2025-06-17 09:00:00,203.0.113.50,192.168.1.1,12345,22,SSH,Brute Force Attack,10,,SSH brute force - 1500 attempts in 5 minutes
+2025-06-17 09:00:01,203.0.113.50,192.168.1.1,12346,22,SSH,Brute Force Attack,10,,
+2025-06-17 09:00:02,203.0.113.50,192.168.1.1,12347,22,SSH,Brute Force Attack,10,,
+2025-06-17 09:00:03,203.0.113.50,192.168.1.1,12348,22,SSH,Brute Force Attack,10,,
+2025-06-17 09:00:04,203.0.113.50,192.168.1.1,12349,22,SSH,Brute Force Attack,10,,
+2025-06-17 09:05:00,203.0.113.50,192.168.1.1,12350,443,TCP,Port Scan,7,,Port probe against firewall - port 443
+2025-06-17 09:05:01,203.0.113.50,192.168.1.1,12351,80,TCP,Port Scan,7,,Port probe against firewall - port 80
+2025-06-17 09:05:02,203.0.113.50,192.168.1.1,12352,8080,TCP,Port Scan,7,,Port probe against firewall - port 8080
+2025-06-17 09:05:03,203.0.113.50,192.168.1.1,12353,8443,TCP,Port Scan,7,,Port probe against firewall - port 8443
+2025-06-17 09:05:04,203.0.113.50,192.168.1.1,12354,443,TCP,Port Scan,7,,Port probe against firewall - port 443
+2025-06-17 09:10:00,198.51.100.22,192.168.1.100,44444,25,SMTP,Spam Detection,9,,Outbound spam flood detected - 5000 emails
+2025-06-17 09:15:30,10.0.0.100,10.0.0.88,54330,389,LDAP,Authentication Success,3,svc_ldap,LDAP service account authentication
+2025-06-17 09:20:00,10.0.0.45,10.0.0.200,54331,53,DNS,DNS Query,1,,DNS request to internal DNS server
+2025-06-17 09:25:15,10.0.0.45,10.0.0.88,54332,443,TCP,Web Traffic,2,,HTTPS connection to internal web server
+2025-06-17 09:30:00,10.0.0.45,10.0.0.88,54333,443,TCP,Web Traffic,2,,HTTPS connection to internal web server
+2025-06-17 09:35:00,172.16.0.50,192.168.1.200,55555,22,SSH,Authentication Failure,8,root,SSH root login attempt from internal network
+2025-06-17 09:35:01,172.16.0.50,192.168.1.200,55556,22,SSH,Authentication Failure,8,root,SSH root login attempt - invalid
+2025-06-17 09:35:02,172.16.0.50,192.168.1.200,55557,22,SSH,Authentication Failure,8,root,SSH root login attempt - brute force
+2025-06-17 09:40:00,10.0.0.45,10.0.0.88,54334,443,TCP,Web Traffic,2,,HTTPS connection to internal web server
+2025-06-17 09:45:00,10.0.0.45,10.0.0.88,54335,443,TCP,Web Traffic,2,,HTTPS connection to internal web server
+2025-06-17 09:50:00,198.51.100.22,192.168.1.100,44445,22,SSH,Data Exfiltration,10,,Large outbound data transfer via SCP - 2GB
+2025-06-17 09:55:00,10.0.0.45,10.0.0.88,54336,443,TCP,Web Traffic,2,,HTTPS connection to internal web server
+2025-06-17 10:00:00,192.168.1.100,203.0.113.50,60000,443,TCP,C2 Communication,10,,Beaconing to known malicious IP - periodic 60s interval
+2025-06-17 10:01:00,192.168.1.100,203.0.113.50,60001,443,TCP,C2 Communication,10,,Beaconing to known malicious IP
+2025-06-17 10:02:00,192.168.1.100,203.0.113.50,60002,443,TCP,C2 Communication,10,,Beaconing to known malicious IP
+2025-06-17 10:05:00,10.0.0.45,10.0.0.88,54337,443,TCP,Web Traffic,2,,HTTPS connection to internal web server
+2025-06-17 10:10:00,10.0.0.45,10.0.0.88,54338,443,TCP,Web Traffic,2,,HTTPS connection to internal web server
+2025-06-17 10:15:00,10.0.0.45,10.0.0.88,54339,443,TCP,Web Traffic,2,,HTTPS connection to internal web server
+2025-06-17 10:20:00,10.0.0.45,10.0.0.88,54340,443,TCP,Web Traffic,2,,HTTPS connection to internal web server
+2025-06-17 10:25:00,10.0.0.45,10.0.0.88,54341,443,TCP,Web Traffic,2,,HTTPS connection to internal web server

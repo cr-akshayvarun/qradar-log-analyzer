@@ -1,0 +1,223 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen,
+    Ubuntu, Cantarell, sans-serif;
+  background: #0f1923;
+  color: #e0e0e0;
+}
+
+.app {
+  min-height: 100vh;
+}
+
+.main-content {
+  padding: 24px 32px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.card {
+  background: #1a2332;
+  border: 1px solid #2a3a4e;
+  border-radius: 12px;
+  padding: 24px;
+  margin-bottom: 20px;
+}
+
+.card-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: #8899aa;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 16px;
+}
+
+.stat-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.stat-card {
+  background: #1a2332;
+  border: 1px solid #2a3a4e;
+  border-radius: 12px;
+  padding: 20px;
+  text-align: center;
+}
+
+.stat-value {
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.stat-label {
+  font-size: 12px;
+  color: #8899aa;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.stat-card.critical .stat-value { color: #ff4757; }
+.stat-card.high .stat-value { color: #ffa502; }
+.stat-card.medium .stat-value { color: #eccc68; }
+.stat-card.low .stat-value { color: #7bed9f; }
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-primary {
+  background: #2e86de;
+  color: white;
+}
+
+.btn-primary:hover {
+  background: #2271c9;
+}
+
+.btn-primary:disabled {
+  background: #4a6a8a;
+  cursor: not-allowed;
+}
+
+.file-upload-zone {
+  border: 2px dashed #2a3a4e;
+  border-radius: 12px;
+  padding: 48px;
+  text-align: center;
+  transition: all 0.2s;
+  cursor: pointer;
+}
+
+.file-upload-zone:hover {
+  border-color: #2e86de;
+  background: rgba(46, 134, 222, 0.05);
+}
+
+.file-upload-zone.has-file {
+  border-color: #7bed9f;
+  background: rgba(123, 237, 159, 0.05);
+}
+
+.upload-icon {
+  font-size: 48px;
+  margin-bottom: 16px;
+}
+
+.logs-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.logs-table th,
+.logs-table td {
+  padding: 12px 16px;
+  text-align: left;
+  border-bottom: 1px solid #2a3a4e;
+}
+
+.logs-table th {
+  color: #8899aa;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.logs-table tr:hover {
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.badge {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.badge-critical { background: rgba(255, 71, 87, 0.2); color: #ff4757; }
+.badge-high { background: rgba(255, 165, 2, 0.2); color: #ffa502; }
+.badge-medium { background: rgba(236, 204, 104, 0.2); color: #eccc68; }
+.badge-low { background: rgba(123, 237, 159, 0.2); color: #7bed9f; }
+
+.chart-container {
+  height: 300px;
+  width: 100%;
+}
+
+.anomaly-list,
+.incident-list {
+  display: grid;
+  gap: 16px;
+}
+
+.recommendation-card {
+  background: #1a2332;
+  border: 1px solid #2a3a4e;
+  border-left: 4px solid #2e86de;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 12px;
+}
+
+.recommendation-card.critical { border-left-color: #ff4757; }
+.recommendation-card.high { border-left-color: #ffa502; }
+.recommendation-card.medium { border-left-color: #eccc68; }
+.recommendation-card.low { border-left-color: #7bed9f; }
+
+.nav-link {
+  color: #8899aa;
+  text-decoration: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  transition: all 0.2s;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: #fff;
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.loading-spinner {
+  border: 3px solid #2a3a4e;
+  border-top: 3px solid #2e86de;
+  border-radius: 50%;
+  width: 32px;
+  height: 32px;
+  animation: spin 0.8s linear infinite;
+  margin: 40px auto;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.alert {
+  padding: 16px;
+  border-radius: 8px;
+  margin-bottom: 16px;
+}
+
+.alert-success { background: rgba(123, 237, 159, 0.1); border: 1px solid #7bed9f; color: #7bed9f; }
+.alert-error { background: rgba(255, 71, 87, 0.1); border: 1px solid #ff4757; color: #ff4757; }
+.alert-info { background: rgba(46, 134, 222, 0.1); border: 1px solid #2e86de; color: #2e86de; }
